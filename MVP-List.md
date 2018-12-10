@@ -4,7 +4,7 @@ Thesana, an Asana clone, is a web application designed to help teams organize, t
 * Hosting on Heroku 
 * Production README 
 * User Auth 
-..* Users can sign up, sign in, sign out 
+  * Users can sign up, sign in, sign out 
 ..* Users can use a demo login to try the site
 ..* Users can't user the app without logging in 
 * Projects 
