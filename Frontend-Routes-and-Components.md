@@ -17,11 +17,11 @@ The following routes, defined in `App`, will render components like so:
   * `TaskDueIndex`
     * `TaskDueIndexItem`
   * `ProjectIndex`
-    * `ProjectIndexItem
+    * `ProjectIndexItem`
 
 * `/projects/:id`
   * `TaskIndex`
-    * `TaskIndexItem
+    * `TaskIndexItem`
 
 * `/projects/:id/tasks/:id`
   * `TaskShow`
