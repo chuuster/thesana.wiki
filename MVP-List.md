@@ -10,10 +10,10 @@ Thesana, an Asana clone, is a web application designed to help teams organize, t
   * Users can't user the app without logging in 
 
 * Projects 
-  * Users to create, view, update, and delete projects  
+  * Users can create, view, update, and delete projects  
 
 * Tasks 
-  * Users to create, view, update, and delete tasks 
+  * Users can create, view, update, and delete tasks 
 
 * Teams 
   * Users can create teams 
