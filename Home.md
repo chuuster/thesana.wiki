@@ -5,6 +5,6 @@ Welcome to the thesana wiki!
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
-+ [Frontend Routes] (Frontend-Routes-and-Components)
++ [Frontend Routes] (frontend-routes-and-components)
 + [Backend Routes] (backend-routes)
 + [Sample State] (sample-state)
