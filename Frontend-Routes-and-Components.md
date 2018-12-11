@@ -5,7 +5,7 @@ Our components are organized as follows:
   * `App` 
     * `NavBar`
     * `SideBar` 
-    * Main Component 
+    * `Main`
 
 The following routes, defined in `App`, will render components like so: 
 * `/login`
