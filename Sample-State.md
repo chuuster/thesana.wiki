@@ -10,7 +10,7 @@
         project: 1, 
         name: "Sneak around",
         assigneeId: 1,
-        due_date: "2019-04-23T18:25:43.511Z";
+        dueDate: "2019-04-23T18:25:43.511Z";
         description: "secret!!!",
         done: false
       },
@@ -20,7 +20,7 @@
         project: 1, 
         name: "Buy snacks",
         assigneeId: 2,
-        due_date: "2019-04-23T18:25:43.511Z";
+        dueDate: "2019-04-23T18:25:43.511Z";
         description: "need ASAP",
         done: false
       }
@@ -29,13 +29,13 @@
     projects: {
       1: {
         id: 1,
-        teamID: 1
+        teamId: 1
         name: 'Secret Project',
         description: "It's a secret"
       },
       2: {
         id: 2,
-        teamID: 1
+        teamId: 1
         name: 'Not-Secret Project',
         description: "It's not a secret"
       }
