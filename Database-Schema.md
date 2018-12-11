@@ -24,8 +24,7 @@ column name     | data type | details
 `created_at`      | datetime  | not null   
 `updated_at`      | datetime  | not null   
 
-* `team_id` references the id in `teams` table; projects `belongs_to` a team 
-
+* `team_id` references the `id` in `teams` table
 
 ## `tasks`
 column name     | data type | details
@@ -41,6 +40,9 @@ column name     | data type | details
 `created_at`	    | datetime	| not null
 `updated_at`	    | datetime	| not null
 
+* `creator_id` references the `id` in `users` table
+* `project_id` references the `id` in `projects` table
+* `assignee_id` references the `id` in `users` table
 
 
 ## `teams`
@@ -62,3 +64,5 @@ column name     | data type | details
 `user_id`	      | integer	    | not null, foreign_key
 `team_id`	      | integer	    | not null, foreign_key
 
+* `user_id` references the `id` in `users` table
+* `team_id` references the `id` in `teams` table
