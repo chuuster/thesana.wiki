@@ -31,8 +31,8 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id` 	            | integer	  | not null, primary key
-`creator`	        | integer	  | not null, foreign key
-`project`	        | integer	  | not null, foreign key
+`creator_id`	        | integer	  | not null, foreign key
+`project_id`	        | integer	  | not null, foreign key
 `name`	          | string	
 `assignee_id`	    | integer	  | foreign key
 `due_date`	      | datetime	
