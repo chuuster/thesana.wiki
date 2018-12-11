@@ -24,7 +24,7 @@ column name     | data type | details
 `created_at`      | datetime  | not null   
 `updated_at`      | datetime  | not null   
 
-
+* `team_id` references the id in `teams` table; projects `belongs_to` a team 
 
 
 ## `tasks`
