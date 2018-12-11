@@ -26,6 +26,6 @@ The following routes, defined in `App`, will render components like so:
 * `/projects/:id/tasks/:id`
   * `TaskShow`
 
-* /teams/:id
+* `/teams/:id`
   * `TeamShow`
 
