@@ -12,19 +12,19 @@ Thesana, an Asana clone, is a web application designed to help teams organize, t
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
 
-* Projects 
+* Projects (CRUD)
   * Users can create, view, update, and delete projects  
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
 
-* Tasks 
+* Tasks (CRUD)
   * Users can create, view, update, and delete tasks 
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
 
-* Teams 
+* Teams (CRU)
   * Users can create teams 
   * Users can add team members 
   * Adequate styling
