@@ -18,8 +18,6 @@
 * `POST /api/projects` - creates a project
 * `PATCH /api/projects/:id` - edits project info 
 * `DELETE /api/projects/:id` - delete project 
-
-* `GET /api/projects/:id/tasks` - returns all tasks belonging to a project
 * `POST /api/projects/:id/tasks` - creates a task within a project 
 
 ### `tasks`
