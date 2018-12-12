@@ -1,7 +1,7 @@
 Welcome to the thesana wiki!
 
 # Thesana Proposal 
-[Thesana Heroku]()
+[Thesana Heroku](https://thesana.herokuapp.com)
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
