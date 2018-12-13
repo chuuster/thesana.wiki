@@ -5,7 +5,7 @@ Our components are organized as follows:
   * `App` 
     * `NavBar`
     * `SideBar` 
-    * `Main`
+    * `Home`
 
 The following routes, defined in `App`, will render components like so: 
 * `/login`
@@ -13,19 +13,29 @@ The following routes, defined in `App`, will render components like so:
 * `/signup`
   * `SessionForm`
 
-* `/`
-  * `TaskDueIndex`
-    * `TaskDueIndexItem`
-  * `ProjectIndex`
-    * `ProjectIndexItem`
+* `/home`
+  * `SideBarContainer`
+  * `MainContent`
+    * `TaskDueIndex`
+      * `TaskDueIndexItem`
+    * `ProjectIndex`
+      * `ProjectIndexItem`
 
 * `/projects/:id`
-  * `TaskIndex`
-    * `TaskIndexItem`
+  * `SideBarContainer`
+  * `MainContent`
+    * `TaskIndex`
+      * `TaskIndexItem`
 
 * `/projects/:id/tasks/:id`
-  * `TaskShow`
+  * `SideBarContainer`
+  * `MainContent`
+    * `TaskIndex`
+      * `TaskIndexItem`
+    * `TaskShow`
 
 * `/teams/:id`
-  * `TeamShow`
+  * `SideBarContainer`
+  * `MainContent`
+    * `TeamShow`
 
